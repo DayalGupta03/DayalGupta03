@@ -95,7 +95,7 @@
 
 ---
 
-## 🎯 Goals for 2025
+## 🎯 Goals for 2026
 
 - Become strong in **DSA & problem-solving**  
 - Build a strong **full-stack portfolio**  
